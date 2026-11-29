@@ -47,8 +47,10 @@ The interactive shell loads, in this order:
 Update the packages:
 
 ```sh
-brew update && brew bundle install --file=~/.dotfiles/homebrew/Brewfile && brew upgrade
+brew update && brew bundle install --file=~/.dotfiles/homebrew/Brewfile && brew upgrade --greedy && mas upgrade
 ```
+
+`--greedy` also upgrades the casks that update themselves, which `brew upgrade` skips and `brew bundle check` then reports as outdated; `mas upgrade` updates the Mac App Store apps. Both may ask for the password (`sudo`), so run them in a terminal.
 
 ## Claude Code
 
