@@ -66,8 +66,8 @@ brew "yt-dlp"
 # Speech-to-text, locally (OpenAI Whisper in C/C++)
 brew "whisper.cpp"
 
-# PostgreSQL object-relational database system
-brew "postgresql@14"
+# PostgreSQL object-relational database system (keg-only, linked for psql)
+brew "postgresql@18", link: true
 
 # MongoDB shell
 brew "mongosh"
