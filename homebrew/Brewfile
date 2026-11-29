@@ -63,6 +63,9 @@ brew "ffmpeg"
 # Download audio and video
 brew "yt-dlp"
 
+# Speech-to-text, locally (OpenAI Whisper in C/C++)
+brew "whisper.cpp"
+
 # PostgreSQL object-relational database system
 brew "postgresql@14"
 
