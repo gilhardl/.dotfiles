@@ -142,9 +142,6 @@ cask "figma"
 # Windows apps without Windows
 cask "crossover"
 
-# Cloud PC
-cask "shadow"
-
 # Remote desktop
 cask "anydesk"
 
